@@ -1,25 +1,54 @@
-The data is related with direct marketing campaigns of a banking institution. The marketing campaigns were based on phone calls. Often, more than one contact to the same client was required, in order to access if the product (bank term deposit) would be ('yes') or not ('no') subscribed.
+# Bank Marketing Campaign Dataset
 
-Files
-train.csv - the training set
-test.csv - the test set
-sample_submission.csv - a sample submission file in the correct format
-Input variables:
-1 last contact date: last contact date
-2 age (numeric)
-3 job : type of job
-4 marital : marital status (categorical: "married","divorced","single"; note: "divorced" means divorced or widowed)
-5 education (categorical: "unknown","secondary","primary","tertiary")
-6 default: has credit in default? (binary: "yes","no")
-7 balance: average yearly balance, in euros (numeric)
-8 housing: has housing loan? (binary: "yes","no")
-9 loan: has personal loan? (binary: "yes","no")
-10 contact: contact communication type (categorical: "unknown","telephone","cellular")
-11 duration: last contact duration, in seconds (numeric)
-12 campaign: number of contacts performed during this campaign and for this client (numeric, includes last contact)
-13 pdays: number of days that passed by after the client was last contacted from a previous campaign (numeric, -1 means client was not previously contacted)
-14 previous: number of contacts performed before this campaign and for this client (numeric)
-15 poutcome: outcome of the previous marketing campaign (categorical: "unknown","other","failure","success")
+## Overview
 
-Output variable (desired target):
-16 target: has the client subscribed a term deposit? (binary: "yes","no")
+This dataset contains information related to direct marketing campaigns conducted by a banking institution. The marketing campaigns were primarily based on phone calls. In many cases, multiple contacts were made with the same client to determine whether they would subscribe to a bank term deposit.
+
+The objective of this dataset is to predict whether a client will subscribe to a term deposit ("yes" or "no").
+
+---
+
+## Files Included
+
+- train.csv – Training dataset containing input features and the target variable.
+- test.csv – Test dataset containing input features only.
+- sample_submission.csv – Example submission file showing the correct output format.
+
+---
+
+## Input Variables
+
+1. last_contact_date – Date of the last contact with the client  
+2. age – Age of the client (numeric)  
+3. job – Type of job (categorical)  
+4. marital – Marital status  
+   - Categories: "married", "divorced", "single"  
+   - Note: "divorced" includes divorced or widowed clients  
+5. education – Education level  
+   - Categories: "unknown", "secondary", "primary", "tertiary"  
+6. default – Has credit in default? ("yes", "no")  
+7. balance – Average yearly balance in euros (numeric)  
+8. housing – Has a housing loan? ("yes", "no")  
+9. loan – Has a personal loan? ("yes", "no")  
+10. contact – Contact communication type  
+    - Categories: "unknown", "telephone", "cellular"  
+11. duration – Duration of the last contact in seconds (numeric)  
+12. campaign – Number of contacts performed during this campaign for this client (numeric, includes last contact)  
+13. pdays – Number of days since the client was last contacted in a previous campaign  
+    - -1 indicates the client was not previously contacted  
+14. previous – Number of contacts performed before this campaign for this client (numeric)  
+15. poutcome – Outcome of the previous marketing campaign  
+    - Categories: "unknown", "other", "failure", "success"  
+
+---
+
+## Output Variable (Target)
+
+16. target – Has the client subscribed to a term deposit?  
+   - Values: "yes", "no"
+
+---
+
+## Task
+
+Build a classification model to predict whether a client will subscribe to a term deposit based on the provided features.
